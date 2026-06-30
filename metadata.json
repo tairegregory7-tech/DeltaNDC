@@ -1,0 +1,6 @@
+{
+  "name": "Delta State NDC 5/5 Support Initiative",
+  "description": "The official digital platform for the Delta State NDC 5/5 Support Initiative, empowering citizens with civic resources, campaign tools, events, and supporter registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
